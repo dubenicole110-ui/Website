@@ -1,0 +1,25 @@
+.box{
+    border: 2px solid goldenrod; 
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-self: center;
+}
+body{
+    display: flex;
+    align-items:center ;
+    gap: 90px;
+    
+}
+
+.box{
+     border: 2px solid rgb(32, 82, 218); 
+    width: 90px;
+    height: 90px;
+    display: flex;
+    justify-self: center;
+}
+#Homepage{
+    width: 100%;
+    height: 100vh;
+}
